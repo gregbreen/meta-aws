@@ -23,6 +23,7 @@ SRCREV = "8acc72740fdc432c700ab2c04591e37518fee750"
 inherit cmake pkgconfig ptest
 
 COMPATIBLE_MACHINE:riscv64 = "null"
+# nooelint: oelint.vars.specific
 COMPATIBLE_HOST:arm = "null"
 
 PACKAGECONFIG ??= "\
